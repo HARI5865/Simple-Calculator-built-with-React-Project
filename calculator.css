@@ -1,0 +1,147 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  background:
+    radial-gradient(circle at 15% 20%, #5533a5 0%, transparent 35%),
+    radial-gradient(circle at 85% 80%, #126d91 0%, transparent 35%),
+    linear-gradient(135deg, #090d20, #171c3b, #101a32);
+}
+
+.calculator {
+  width: 350px;
+  padding: 25px;
+  border-radius: 25px;
+  background: rgba(20, 25, 48, 0.92);
+  border: 1px solid rgba(255,255,255,0.12);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+}
+
+.status {
+  color: #53e6b0;
+  font-size: 10px;
+}
+
+.screen {
+  min-height: 120px;
+  padding: 20px 15px;
+  margin-bottom: 20px;
+  border-radius: 15px;
+  background: #0a1021;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.expression {
+  color: #8290ad;
+  font-size: 14px;
+  min-height: 20px;
+}
+
+.display {
+  color: #ffffff;
+  font-size: 38px;
+  font-weight: 600;
+  max-width: 100%;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.buttons button {
+  height: 60px;
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 14px;
+  background: #242d49;
+  color: white;
+  font-size: 21px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.buttons button:hover {
+  background: #39476c;
+  transform: translateY(-3px);
+}
+
+.buttons button:active {
+  transform: scale(0.94);
+}
+
+.buttons button.special {
+  background: #39435f;
+  color: #65d9f5;
+}
+
+.buttons button.operator {
+  background: #4935a0;
+  color: white;
+}
+
+.buttons button.operator:hover {
+  background: #6650cf;
+}
+
+.buttons button.equal {
+  background: linear-gradient(135deg, #12b8a6, #267de0);
+  color: white;
+}
+
+.buttons button.equal:hover {
+  background: linear-gradient(135deg, #18d5bc, #398fff);
+}
+
+.footer {
+  margin-top: 22px;
+  color: #7785a7;
+  font-size: 9px;
+  text-align: center;
+  letter-spacing: 1.5px;
+}
+
+@media (max-width: 420px) {
+  .calculator {
+    width: 100%;
+    max-width: 350px;
+    padding: 18px;
+  }
+
+  .buttons {
+    gap: 9px;
+  }
+
+  .buttons button {
+    height: 55px;
+  }
+}
